@@ -1,0 +1,14 @@
+:root{--bg:#090b10;--bg-elevated:#121722;--bg-inset:#0b0a0f;--text:#f0f2f5;--text-muted:#9aa4b2;--text-faint:#687386;--accent:#a970ff;--accent-strong:#c49bff;--border:#293142;--border-subtle:#1b2230;--code:#ffcb87}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.6}
+body::before{content:"";position:fixed;inset:0;background:radial-gradient(ellipse at top,rgba(169,112,255,.055),transparent 60%);pointer-events:none}
+a{color:var(--accent-strong)}.topbar{position:sticky;top:0;display:flex;gap:16px;align-items:center;padding:14px 22px;background:rgba(9,11,16,.78);border-bottom:1px solid var(--border-subtle);backdrop-filter:blur(16px)}
+.logo{font-weight:800;color:#fff}.tag{color:var(--text-faint);font-size:12px;letter-spacing:.12em}
+.sidebar{position:fixed;left:0;top:57px;bottom:0;width:210px;padding:18px 12px;background:rgba(13,16,23,.92);border-right:1px solid var(--border-subtle)}
+.sidebar nav{display:flex;flex-direction:column;gap:4px}.sidebar a{color:var(--text-muted);text-decoration:none;padding:9px 12px;border-radius:8px}
+.sidebar a.active{background:linear-gradient(90deg,rgba(169,112,255,.11),rgba(169,112,255,.025));color:#fff;border-left:3px solid var(--accent)}
+main{margin-left:210px;padding:36px 28px}.panel{max-width:900px}.kicker{color:var(--accent-strong);letter-spacing:.14em;font-size:12px}
+h1{font-size:42px;margin:.2em 0}.lede{color:var(--text-muted);font-size:18px}.updated,.ver{color:var(--text-faint);font-size:13px}
+.dl-list{list-style:none;padding:0;display:grid;gap:10px}.dl-list li{background:var(--bg-elevated);border:1px solid var(--border);border-radius:10px;padding:14px 16px;display:flex;justify-content:space-between;gap:12px}
+.dl-list span{color:var(--text-muted)}.callout{background:var(--bg-elevated);border:1px solid var(--border);border-radius:10px;padding:14px 16px}
+.dl-btn{flex-shrink:0;align-self:center;background:rgba(169,112,255,.11);border:1px solid rgba(163,113,247,.4);color:var(--accent-strong);text-decoration:none;padding:8px 16px;border-radius:8px;font-weight:600;font-size:14px}
+.dl-btn.disabled{opacity:.55}@media(max-width:760px){.sidebar{display:none}main{margin-left:0}}
