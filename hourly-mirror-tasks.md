@@ -71,11 +71,4 @@ These exist in the repo but are **not** scanned hourly:
 
 ---
 
-## Token & access
-
-- Classic PAT with `repo` scope is used for all API calls.
-- Token is stored in the bot’s context. Rotate it periodically and update the bot if needed.
-
----
-
 *Last updated: 2026-12-01*
